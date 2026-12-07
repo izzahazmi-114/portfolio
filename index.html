@@ -11,15 +11,17 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <header class="site-header">
     <nav class="container nav">
       <a href="#" class="logo">Izzah<span class="accent">.</span></a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a href="assets/resume/Nurul-Izzah-Aina-Resume.pdf" class="nav-cta" target="_blank" rel="noopener">Résumé</a></li>
       </ul>
     </nav>
   </header>
@@ -28,8 +30,15 @@
     <section class="hero container">
       <div class="hero-text">
         <p class="eyebrow">Mobile Developer · Computer Science Student</p>
-        <h1>Hi, I'm <span class="accent">Nurul Izzah Aina</span></h1>
+        <h1><span class="hi">Hi, I'm</span> <span class="accent name">Nurul Izzah Aina</span></h1>
         <p class="lead">I build cross-platform mobile apps with Flutter, backed by Supabase and Firebase.</p>
+        <dl class="facts">
+          <div><dt>Status</dt><dd><span class="dot"></span>Open to work</dd></div>
+          <div><dt>Study</dt><dd>BSc (Hons.) Computer Science, Mobile Computing · UiTM Kuala Terengganu</dd></div>
+          <div><dt>Based in</dt><dd>Kemaman, Terengganu, Malaysia</dd></div>
+          <div><dt>Languages</dt><dd>Malay, English, Arabic</dd></div>
+          <div><dt>Main stack</dt><dd>Flutter · Dart · Supabase · Firebase</dd></div>
+        </dl>
         <div class="hero-actions">
           <a href="#projects" class="btn">See my work</a>
           <a href="#contact" class="btn btn-outline">Contact me</a>
@@ -37,61 +46,117 @@
       </div>
 
       <!-- Phone mockup showing the MiniGame home screen -->
-      <div class="phone" aria-hidden="true">
+      <div class="phone-wrap" aria-hidden="true">
+      <div class="phone">
         <div class="phone-notch"></div>
         <div class="phone-screen has-img">
           <img src="assets/images/minigame/games.jpg" alt="">
         </div>
       </div>
+      </div>
     </section>
 
-    <section id="about" class="container section">
-      <h2>About</h2>
-      <p>
-        I'm a Bachelor of Computer Science (Hons.) Mobile Computing student at
-        Universiti Teknologi MARA (UiTM) Kuala Terengganu. I enjoy turning ideas into
-        clean, responsive mobile apps, from designing the screens in Figma to building them
-        in Flutter and connecting them to Supabase or Firebase.
-      </p>
+    <!-- Highlights strip -->
+    <section class="container stats" aria-label="Highlights">
+      <div><strong data-count="4">4</strong><span>Apps built</span></div>
+      <div><strong data-count="2">2</strong><span>Apps live online</span></div>
     </section>
 
-    <section id="education" class="container section">
-      <h2>Education</h2>
-      <article class="card edu">
-        <div>
-          <h3>Bachelor of Computer Science (Hons.) Mobile Computing</h3>
-          <p class="muted">Universiti Teknologi MARA (UiTM) Kuala Terengganu</p>
-          <p>Current CGPA: <strong>3.43</strong></p>
+    <!-- Moving tech-stack strip -->
+    <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-group"><span><img src="assets/icons/gold/flutter.svg" alt="" width="22" height="22">Flutter</span><span><img src="assets/icons/gold/dart.svg" alt="" width="22" height="22">Dart</span><span><img src="assets/icons/gold/supabase.svg" alt="" width="22" height="22">Supabase</span><span><img src="assets/icons/gold/firebase.svg" alt="" width="22" height="22">Firebase</span><span><img src="assets/icons/gold/laravel.svg" alt="" width="22" height="22">Laravel</span><span><img src="assets/icons/gold/php.svg" alt="" width="22" height="22">PHP</span><span><img src="assets/icons/gold/mediapipe.svg" alt="" width="22" height="22">MediaPipe</span><span><img src="assets/icons/gold/tensorflow.svg" alt="" width="22" height="22">TensorFlow Lite</span><span><img src="assets/icons/gold/python.svg" alt="" width="22" height="22">Python</span><span><img src="assets/icons/gold/docker.svg" alt="" width="22" height="22">Docker</span><span><img src="assets/icons/gold/mariadb.svg" alt="" width="22" height="22">MariaDB</span><span><img src="assets/icons/gold/figma.svg" alt="" width="22" height="22">Figma</span><span><img src="assets/icons/gold/javascript.svg" alt="" width="22" height="22">JavaScript</span><span><img src="assets/icons/gold/github.svg" alt="" width="22" height="22">GitHub</span></div>
+      <div class="ticker-group"><span><img src="assets/icons/gold/flutter.svg" alt="" width="22" height="22">Flutter</span><span><img src="assets/icons/gold/dart.svg" alt="" width="22" height="22">Dart</span><span><img src="assets/icons/gold/supabase.svg" alt="" width="22" height="22">Supabase</span><span><img src="assets/icons/gold/firebase.svg" alt="" width="22" height="22">Firebase</span><span><img src="assets/icons/gold/laravel.svg" alt="" width="22" height="22">Laravel</span><span><img src="assets/icons/gold/php.svg" alt="" width="22" height="22">PHP</span><span><img src="assets/icons/gold/mediapipe.svg" alt="" width="22" height="22">MediaPipe</span><span><img src="assets/icons/gold/tensorflow.svg" alt="" width="22" height="22">TensorFlow Lite</span><span><img src="assets/icons/gold/python.svg" alt="" width="22" height="22">Python</span><span><img src="assets/icons/gold/docker.svg" alt="" width="22" height="22">Docker</span><span><img src="assets/icons/gold/mariadb.svg" alt="" width="22" height="22">MariaDB</span><span><img src="assets/icons/gold/figma.svg" alt="" width="22" height="22">Figma</span><span><img src="assets/icons/gold/javascript.svg" alt="" width="22" height="22">JavaScript</span><span><img src="assets/icons/gold/github.svg" alt="" width="22" height="22">GitHub</span></div>
+    </div>
+    </div>
+
+
+    <section id="about" class="container section about-grid">
+      <div>
+        <div class="about-me">
+          <img src="assets/images/profile.jpg" alt="Portrait of Nurul Izzah Aina Mohd Azmi" class="profile-photo" width="400" height="400">
+          <div>
+            <p class="section-eyebrow">Get to know me</p>
+            <h2>About</h2>
+            <p class="about-text">
+              I'm a Bachelor of Computer Science (Hons.) Mobile Computing student at
+              Universiti Teknologi MARA (UiTM) Kuala Terengganu. I enjoy turning ideas into
+              clean, responsive mobile apps, from designing the screens in Figma to building them
+              in Flutter and connecting them to Supabase or Firebase. During my internship at
+              Huali Global, I also built Laravel websites and admin dashboards and improved a
+              company ERP system.
+            </p>
+          </div>
         </div>
-        <span class="date">2024 – Present</span>
-      </article>
+      </div>
+      <div id="education">
+        <p class="section-eyebrow">Education</p>
+        <article class="card edu">
+          <div class="edu-item">
+            <span class="date">2024 – Present</span>
+            <h3>Bachelor of Computer Science (Hons.) Mobile Computing</h3>
+            <p class="muted">Universiti Teknologi MARA (UiTM) Kuala Terengganu</p>
+          </div>
+          <div class="edu-item">
+            <span class="date">2022 – 2023</span>
+            <h3>Computer Science</h3>
+            <p class="muted">Kolej Matrikulasi Pahang</p>
+          </div>
+        </article>
+
+        <p class="section-eyebrow certs-title">Certifications</p>
+        <ul class="certs">
+          <li>
+            <span class="cert-year">2025</span>
+            <div><strong>Responsive Web Design</strong><span class="muted">freeCodeCamp</span></div>
+          </li>
+          <li>
+            <span class="cert-year">2025</span>
+            <div><strong>Introduction to IoT</strong><span class="muted">Cisco Networking Academy</span></div>
+          </li>
+        </ul>
+      </div>
     </section>
 
+    <div class="band">
     <section id="skills" class="container section">
+      <p class="section-eyebrow">What I work with</p>
       <h2>Skills</h2>
 
       <h3 class="skill-title">Main Stack</h3>
       <ul class="tags tags-main">
-        <li>Flutter</li><li>Dart</li><li>Supabase</li><li>Firebase</li>
+        <li><img src="assets/icons/gold/flutter.svg" alt="" class="ti">Flutter</li><li><img src="assets/icons/gold/dart.svg" alt="" class="ti">Dart</li><li><img src="assets/icons/gold/supabase.svg" alt="" class="ti">Supabase</li><li><img src="assets/icons/gold/firebase.svg" alt="" class="ti">Firebase</li>
       </ul>
 
       <div class="skill-grid">
         <div class="card">
           <h3>Programming</h3>
           <ul class="tags">
-            <li>Python</li><li>Java</li><li>C++</li><li>Dart</li><li>HTML</li><li>CSS</li>
+            <li><img src="assets/icons/python.svg" alt="" class="ti">Python</li><li><img src="assets/icons/openjdk.svg" alt="" class="ti">Java</li><li><img src="assets/icons/cplusplus.svg" alt="" class="ti">C++</li><li><img src="assets/icons/dart.svg" alt="" class="ti">Dart</li><li><img src="assets/icons/php.svg" alt="" class="ti">PHP</li><li><img src="assets/icons/javascript.svg" alt="" class="ti">JavaScript</li><li><img src="assets/icons/html5.svg" alt="" class="ti">HTML</li><li><img src="assets/icons/css.svg" alt="" class="ti">CSS</li>
           </ul>
         </div>
         <div class="card">
           <h3>Frameworks &amp; Development</h3>
           <ul class="tags">
-            <li>Flutter</li><li>Figma</li><li>Responsive Web Design</li>
+            <li><img src="assets/icons/flutter.svg" alt="" class="ti">Flutter</li><li><img src="assets/icons/laravel.svg" alt="" class="ti">Laravel</li><li><img src="assets/icons/filament.svg" alt="" class="ti">Filament 5</li><li>Responsive Web Design</li><li>UI/UX Design</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Databases &amp; Tools</h3>
+          <ul class="tags">
+            <li><img src="assets/icons/mariadb.svg" alt="" class="ti">MariaDB</li><li>SQL</li><li><img src="assets/icons/supabase.svg" alt="" class="ti">Supabase</li><li><img src="assets/icons/firebase.svg" alt="" class="ti">Firebase</li><li><img src="assets/icons/docker.svg" alt="" class="ti">Docker</li><li><img src="assets/icons/git.svg" alt="" class="ti">Git</li><li><img src="assets/icons/github.svg" alt="" class="ti">GitHub</li>
           </ul>
         </div>
         <div class="card">
           <h3>Data Tools</h3>
           <ul class="tags">
-            <li>Weka</li><li>Power BI</li><li>Maple</li><li>Word</li><li>Excel</li>
+            <li>Power BI</li><li>Weka</li><li>Maple</li><li>Excel</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Design &amp; Productivity</h3>
+          <ul class="tags">
+            <li><img src="assets/icons/figma.svg" alt="" class="ti">Figma</li><li>Canva</li><li>Word</li><li>PowerPoint</li>
           </ul>
         </div>
         <div class="card">
@@ -104,16 +169,101 @@
         </div>
       </div>
     </section>
+    </div>
 
+    <section id="experience" class="container section">
+      <p class="section-eyebrow">Where I've worked</p>
+      <h2>Experience</h2>
+      <!-- TODO: add internship dates in .date below, e.g. "Mar 2026 – Aug 2026" -->
+      <article class="card job">
+        <div class="job-head">
+          <div>
+            <h3>Huali Global Sdn. Bhd.</h3>
+            <p class="job-role">Programmer, Web Developer &amp; System Developer Intern</p>
+          </div>
+          <span class="date">Internship</span>
+        </div>
+        <ul class="job-points">
+          <li>Built and maintained company and client websites with Laravel, PHP and Filament 5, including admin dashboards and content management.</li>
+          <li>Improved the UI/UX of the company ERP system and developed features across its modules.</li>
+          <li>Tested the ERP and Vector POS systems to find errors, check workflows and confirm features met requirements.</li>
+          <li>Managed database migrations and local environments with MariaDB and Docker, and used Git and GitHub for version control.</li>
+        </ul>
+        <div class="job-projects">
+          <div class="job-project">
+            <h4>HGSB &amp; SSB websites and admin dashboard</h4>
+            <p class="muted">Built admin dashboards from scratch to manage website content, products, blogs, images and page settings. Added editable page sections so admins can update content without touching code, plus blog image cropping, multiple image uploads and product links.</p>
+            <ul class="tags tags-sm"><li><img src="assets/icons/laravel.svg" alt="" class="ti">Laravel</li><li><img src="assets/icons/php.svg" alt="" class="ti">PHP</li><li><img src="assets/icons/filament.svg" alt="" class="ti">Filament 5</li><li><img src="assets/icons/mariadb.svg" alt="" class="ti">MariaDB</li><li><img src="assets/icons/docker.svg" alt="" class="ti">Docker</li></ul>
+          </div>
+          <div class="job-project">
+            <h4>FinApp ERP system enhancement</h4>
+            <p class="muted">Improved the Sales, Purchasing, Inventory, Banking and General Ledger modules. Fixed Sales and Service Tax (SST) calculations, built new banking reports, and redesigned forms, tables and report layouts to cut unnecessary scrolling.</p>
+            <ul class="tags tags-sm"><li>ERP</li><li>UI/UX</li><li>Reports</li><li>SST</li></ul>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="band-dark">
     <section id="projects" class="container section">
+      <p class="section-eyebrow">Selected work</p>
       <h2>Projects</h2>
       <div class="grid projects-grid">
-        <!-- TODO: confirm each description, add tech tags (e.g. <ul class="tags tags-sm"><li>Flutter</li></ul>)
-             and real links. Remove a link line if the project has no demo or code to show. -->
-        <article class="card project project-featured">
+        <article class="card project project-featured proj-bim">
           <div class="featured-main">
             <div class="project-head">
               <span class="project-num">01</span>
+              <span class="status status-live">Released · v1.1.3</span>
+            </div>
+            <div class="project-title">
+              <img src="assets/images/bim/icon.png" alt="Bimo, the BIM Learn mascot" class="app-icon">
+              <h3>BIM Learn</h3>
+            </div>
+            <p class="tagline">“Same Hands, More Voices.”</p>
+            <p class="muted">
+              A game for learning Malaysian Sign Language (Bahasa Isyarat Malaysia). Point your
+              camera at your hand and the app recognises the sign you make, in real time, right on
+              the phone. Learn with a dictionary, lessons and mini-games, play live duels with
+              friends, and dress up Bimo, the mascot.
+            </p>
+            <ul class="tags tags-sm">
+              <li><img src="assets/icons/flutter.svg" alt="" class="ti">Flutter</li><li><img src="assets/icons/dart.svg" alt="" class="ti">Dart</li><li>flutter_bloc</li><li><img src="assets/icons/mediapipe.svg" alt="" class="ti">MediaPipe</li>
+              <li><img src="assets/icons/tensorflow.svg" alt="" class="ti">TensorFlow Lite</li><li><img src="assets/icons/python.svg" alt="" class="ti">Python</li><li><img src="assets/icons/supabase.svg" alt="" class="ti">Supabase</li><li>shadcn_ui</li>
+            </ul>
+            <p class="stat">Platforms: <strong class="plain">Android · Web (PWA)</strong> · iOS in progress</p>
+            <div class="project-cta">
+              <a href="https://izzah114-bim-sign.static.hf.space" class="btn btn-sm" target="_blank" rel="noopener">Try the app / download APK ↗</a>
+            </div>
+          </div>
+          <ul class="features">
+            <li><strong>Sign recognition</strong><span>Hand tracking with MediaPipe and my own TensorFlow Lite model, running on the phone.</span></li>
+            <li><strong>Trained in Python</strong><span>Trained on hand landmarks, labelled with Label Studio and tested on signers it hadn't seen.</span></li>
+            <li><strong>Learn &amp; play</strong><span>A 147-sign dictionary, guided lessons and 20+ mini-games.</span></li>
+            <li><strong>Play together</strong><span>Live 1v1 and co-op duels, XP leaderboards, friends and classes, powered by Supabase Realtime.</span></li>
+          </ul>
+          <div class="gallery">
+            <figure>
+              <div class="mini-phone"><span class="mini-notch"></span><img src="assets/images/bim/learn.jpg" alt="BIM Learn home screen with learning path, streak and leaderboard" loading="lazy"></div>
+              <figcaption><strong>Learn</strong>A learning path, daily streaks, XP goals and a sign of the day.</figcaption>
+            </figure>
+            <figure>
+              <div class="mini-phone"><span class="mini-notch"></span><img src="assets/images/bim/dictionary.jpg" alt="BIM Learn dictionary showing hand signs for the letters A to D" loading="lazy"></div>
+              <figcaption><strong>Dictionary</strong>147 signs with photos, from the alphabet up, with search and saved signs.</figcaption>
+            </figure>
+            <figure>
+              <div class="mini-phone"><span class="mini-notch"></span><img src="assets/images/bim/games.jpg" alt="BIM Learn mini-games such as Sign Puzzle, Speed Run and Sign Hangman" loading="lazy"></div>
+              <figcaption><strong>Mini-games</strong>20+ games like Sign Hangman, Speed Run and Sign Defender, many using the camera.</figcaption>
+            </figure>
+            <figure>
+              <div class="mini-phone"><span class="mini-notch"></span><img src="assets/images/bim/profile.jpg" alt="BIM Learn profile with badges, Bimo stickers, shop, friends and classes" loading="lazy"></div>
+              <figcaption><strong>Profile</strong>Badges, Bimo stickers, the shop, friends and classes.</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="card project project-featured proj-minigame">
+          <div class="featured-main">
+            <div class="project-head">
+              <span class="project-num">02</span>
               <span class="status">In development · Release coming soon</span>
             </div>
             <div class="project-title">
@@ -121,12 +271,12 @@
               <h3>MiniGame</h3>
             </div>
             <p class="muted">
-              A pocket arcade of 85 original games in one app, with a Malaysian flavour.
+              A pocket arcade of 93 original games in one app, with a Malaysian flavour.
               Every level is generated by code and checked to be solvable, and the game runs
               smoothly on touch screens.
             </p>
             <ul class="tags tags-sm">
-              <li>Flutter</li><li>Dart</li><li>Flame</li><li>Forge2D</li>
+              <li><img src="assets/icons/flutter.svg" alt="" class="ti">Flutter</li><li><img src="assets/icons/dart.svg" alt="" class="ti">Dart</li><li>Flame</li><li>Forge2D</li>
               <li>flame_audio</li><li>shared_preferences</li>
             </ul>
             <p class="stat"><strong>2,200+</strong> automated tests with flutter_test and flame_test</p>
@@ -150,13 +300,16 @@
             </figure>
           </div>
         </article>
-        <article class="card project project-featured">
+        <article class="card project project-featured proj-pitihku">
           <div class="featured-main">
             <div class="project-head">
-              <span class="project-num">02</span>
+              <span class="project-num">03</span>
               <span class="status">In development · v1.0.0</span>
             </div>
-            <h3>PitihKu</h3>
+            <div class="project-title">
+              <img src="assets/images/pitihku/icon.png" alt="PitihKu app icon" class="app-icon">
+              <h3>PitihKu</h3>
+            </div>
             <p class="tagline">“Pitih Kita, Kita Jaga”</p>
             <p class="muted">
               A personal expense tracker made for Malaysians. Track your spending across
@@ -164,7 +317,7 @@
               before your next payday.
             </p>
             <ul class="tags tags-sm">
-              <li>Flutter</li><li>Dart</li><li>Supabase</li><li>PostgreSQL</li>
+              <li><img src="assets/icons/flutter.svg" alt="" class="ti">Flutter</li><li><img src="assets/icons/dart.svg" alt="" class="ti">Dart</li><li><img src="assets/icons/supabase.svg" alt="" class="ti">Supabase</li><li>PostgreSQL</li>
               <li>Google ML Kit</li><li>shadcn_ui</li><li>Android &amp; iOS</li>
             </ul>
           </div>
@@ -174,38 +327,103 @@
             <li><strong>Bills &amp; sharing</strong><span>Bill reminders, split bills, debts and loans, shopping lists and trip budgets.</span></li>
             <li><strong>Safe &amp; synced</strong><span>Cloud sync, with a fingerprint or face lock to keep your data private.</span></li>
           </ul>
+          <div class="gallery">
+            <figure>
+              <div class="mini-phone"><span class="mini-notch"></span><img src="assets/images/pitihku/home.jpg" alt="PitihKu Home screen showing total balance and quick actions" loading="lazy"></div>
+              <figcaption><strong>Home</strong>Your total balance, quick actions and Safe to Spend for today.</figcaption>
+            </figure>
+            <figure>
+              <div class="mini-phone"><span class="mini-notch"></span><img src="assets/images/pitihku/transactions.jpg" alt="PitihKu Transactions screen with monthly cash flow" loading="lazy"></div>
+              <figcaption><strong>Transactions</strong>Every expense and income, with quick add, receipt scanning and statement import.</figcaption>
+            </figure>
+            <figure>
+              <div class="mini-phone"><span class="mini-notch"></span><img src="assets/images/pitihku/budgets.jpg" alt="PitihKu Budgets screen with category progress bars" loading="lazy"></div>
+              <figcaption><strong>Budgets</strong>Budgets per category, with a safe amount to spend each day.</figcaption>
+            </figure>
+            <figure>
+              <div class="mini-phone"><span class="mini-notch"></span><img src="assets/images/pitihku/profile.jpg" alt="PitihKu Profile screen with a grid of tools" loading="lazy"></div>
+              <figcaption><strong>Tools</strong>Bills, split bills, debts, trips, festive budgets and more.</figcaption>
+            </figure>
+          </div>
         </article>
-        <article class="card project">
-          <span class="project-num">03</span>
-          <h3>Kedai Kita</h3>
-          <p class="muted">An app for browsing and ordering from local shops.</p>
-          <div class="project-links"><a href="#">Demo</a> · <a href="#">Code</a></div>
-        </article>
-        <article class="card project">
-          <span class="project-num">04</span>
-          <h3>BIM Sign</h3>
-          <p class="muted">An app for learning Malaysian Sign Language (Bahasa Isyarat Malaysia).</p>
-          <div class="project-links"><a href="#">Demo</a> · <a href="#">Code</a></div>
+        <article class="card project project-featured proj-kedai">
+          <div class="featured-main">
+            <div class="project-head">
+              <span class="project-num">04</span>
+              <span class="status status-live">Live prototype · Ongoing</span>
+            </div>
+            <div class="project-title">
+              <img src="assets/images/kedai/icon.png" alt="Kedai Kita shopping cart icon" class="app-icon app-icon-plain">
+              <h3>Kedai Kita</h3>
+            </div>
+            <p class="tagline">Cashier Rush</p>
+            <p class="muted">
+              A Malaysian supermarket cashier game. Scan groceries, take cash, card and QR
+              payments, give the right change and keep customers happy, then grow your
+              minimarket through career and story modes.
+            </p>
+            <ul class="tags tags-sm">
+              <li><img src="assets/icons/html5.svg" alt="" class="ti">HTML5</li><li><img src="assets/icons/css.svg" alt="" class="ti">CSS3</li><li><img src="assets/icons/javascript.svg" alt="" class="ti">JavaScript</li><li>PWA</li>
+              <li>Local Storage</li><li>Netlify</li>
+            </ul>
+            <p class="stat">Platform: <strong class="plain">Web browser</strong> · phone, tablet and desktop</p>
+            <div class="project-cta">
+              <a href="https://kedai-kite.netlify.app/" class="btn btn-sm" target="_blank" rel="noopener">Play it live ↗</a>
+            </div>
+          </div>
+          <ul class="features">
+            <li><strong>Real POS feel</strong><span>A touchscreen register with number keypad, grocery scanning and change to count.</span></li>
+            <li><strong>Lively customers</strong><span>Voiceovers, funny Malaysian dialogue and random events.</span></li>
+            <li><strong>Run the shop</strong><span>Warehouse, upgrades, career progression and a Story Mode.</span></li>
+            <li><strong>Works anywhere</strong><span>Responsive on any screen, saves automatically and plays offline.</span></li>
+          </ul>
+          <div class="tablet-gallery">
+            <figure>
+              <div class="tablet"><span class="tablet-cam"></span><img src="assets/images/kedai/checkout.jpg" alt="Kedai Kita checkout: customer at the counter, bagging station and cash register" loading="lazy"></div>
+              <figcaption><strong>Checkout</strong>Scan, bag heavy items first, then take payment, while customers chat and joke.</figcaption>
+            </figure>
+            <figure>
+              <div class="tablet"><span class="tablet-cam"></span><img src="assets/images/kedai/payment.jpg" alt="Kedai Kita payment step with Cash, Card, QR Pay and Split options" loading="lazy"></div>
+              <figcaption><strong>Payment</strong>Cash, card, QR Pay or split payment, plus loyalty points.</figcaption>
+            </figure>
+            <figure>
+              <div class="tablet"><span class="tablet-cam"></span><img src="assets/images/kedai/shift-finished.jpg" alt="Kedai Kita shift finished screen with receipt and Start Next Shift button" loading="lazy"></div>
+              <figcaption><strong>Shift complete</strong>Finish a shift, check the receipt and upgrade your minimarket.</figcaption>
+            </figure>
+          </div>
         </article>
       </div>
     </section>
+    </div>
 
     <section id="contact" class="container section">
-      <h2>Contact</h2>
-      <p>I'm open to internships and collaboration. Feel free to reach out!</p>
-      <ul class="contact-list">
-        <li>Email: <a href="mailto:izzahazmi71@gmail.com">izzahazmi71@gmail.com</a></li>
-        <li>Location: Kemaman, Terengganu, Malaysia</li>
-        <!-- TODO: add your real links -->
-        <li><a href="#">GitHub</a> · <a href="#">LinkedIn</a></li>
-      </ul>
+      <div class="contact-grid">
+        <div>
+          <p class="section-eyebrow">Let's talk</p>
+          <h2>Contact</h2>
+          <p>I'm open to work and collaboration. Feel free to reach out!</p>
+          <ul class="contact-list">
+            <li><span>Email</span><span><a href="mailto:izzahazmi71@gmail.com">izzahazmi71@gmail.com</a></span></li>
+            <li><span>Location</span><span>Kemaman, Terengganu, Malaysia</span></li>
+            <li><span>GitHub</span><span><a href="https://github.com/izzahazmi-114" target="_blank" rel="noopener">github.com/izzahazmi-114 ↗</a></span></li>
+            <li><span>LinkedIn</span><span><a href="https://www.linkedin.com/in/nurul-izzah-aina-mohd-azmi-385376355/" target="_blank" rel="noopener">Nurul Izzah Aina Mohd Azmi ↗</a></span></li>
+          </ul>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:izzahazmi71@gmail.com" class="btn btn-gold">Email me</a>
+          <a href="assets/resume/Nurul-Izzah-Aina-Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download résumé ↗</a>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="container footer">
     <p>&copy; <span id="year"></span> Nurul Izzah Aina Mohd Azmi</p>
+    <p class="credit">Tech logos: <a href="https://simpleicons.org" target="_blank" rel="noopener">Simple Icons</a> (CC0)</p>
+    <a href="#" class="to-top">Back to top ↑</a>
   </footer>
 
+  <a href="#" class="float-top" aria-label="Back to top">↑</a>
   <script src="js/main.js"></script>
 </body>
 </html>
