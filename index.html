@@ -7,15 +7,18 @@
   <title>Nurul Izzah Aina — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"></div>
   <header class="site-header">
     <nav class="container nav">
-      <a href="#" class="logo">Izzah<span class="accent">.</span></a>
-      <ul class="nav-links">
+      <a href="#" class="logo">Nia<span class="accent">.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -49,8 +52,10 @@
       <div class="phone-wrap" aria-hidden="true">
       <div class="phone">
         <div class="phone-notch"></div>
-        <div class="phone-screen has-img">
-          <img src="assets/images/minigame/games.jpg" alt="">
+        <div class="phone-screen has-img phone-slides">
+          <img src="assets/images/minigame/games.jpg" alt="" class="is-active">
+          <img src="assets/images/bim/learn.jpg" alt="">
+          <img src="assets/images/pitihku/home.jpg" alt="">
         </div>
       </div>
       </div>
@@ -62,13 +67,6 @@
       <div><strong data-count="2">2</strong><span>Apps live online</span></div>
     </section>
 
-    <!-- Moving tech-stack strip -->
-    <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <div class="ticker-group"><span><img src="assets/icons/gold/flutter.svg" alt="" width="22" height="22">Flutter</span><span><img src="assets/icons/gold/dart.svg" alt="" width="22" height="22">Dart</span><span><img src="assets/icons/gold/supabase.svg" alt="" width="22" height="22">Supabase</span><span><img src="assets/icons/gold/firebase.svg" alt="" width="22" height="22">Firebase</span><span><img src="assets/icons/gold/laravel.svg" alt="" width="22" height="22">Laravel</span><span><img src="assets/icons/gold/php.svg" alt="" width="22" height="22">PHP</span><span><img src="assets/icons/gold/mediapipe.svg" alt="" width="22" height="22">MediaPipe</span><span><img src="assets/icons/gold/tensorflow.svg" alt="" width="22" height="22">TensorFlow Lite</span><span><img src="assets/icons/gold/python.svg" alt="" width="22" height="22">Python</span><span><img src="assets/icons/gold/docker.svg" alt="" width="22" height="22">Docker</span><span><img src="assets/icons/gold/mariadb.svg" alt="" width="22" height="22">MariaDB</span><span><img src="assets/icons/gold/figma.svg" alt="" width="22" height="22">Figma</span><span><img src="assets/icons/gold/javascript.svg" alt="" width="22" height="22">JavaScript</span><span><img src="assets/icons/gold/github.svg" alt="" width="22" height="22">GitHub</span></div>
-      <div class="ticker-group"><span><img src="assets/icons/gold/flutter.svg" alt="" width="22" height="22">Flutter</span><span><img src="assets/icons/gold/dart.svg" alt="" width="22" height="22">Dart</span><span><img src="assets/icons/gold/supabase.svg" alt="" width="22" height="22">Supabase</span><span><img src="assets/icons/gold/firebase.svg" alt="" width="22" height="22">Firebase</span><span><img src="assets/icons/gold/laravel.svg" alt="" width="22" height="22">Laravel</span><span><img src="assets/icons/gold/php.svg" alt="" width="22" height="22">PHP</span><span><img src="assets/icons/gold/mediapipe.svg" alt="" width="22" height="22">MediaPipe</span><span><img src="assets/icons/gold/tensorflow.svg" alt="" width="22" height="22">TensorFlow Lite</span><span><img src="assets/icons/gold/python.svg" alt="" width="22" height="22">Python</span><span><img src="assets/icons/gold/docker.svg" alt="" width="22" height="22">Docker</span><span><img src="assets/icons/gold/mariadb.svg" alt="" width="22" height="22">MariaDB</span><span><img src="assets/icons/gold/figma.svg" alt="" width="22" height="22">Figma</span><span><img src="assets/icons/gold/javascript.svg" alt="" width="22" height="22">JavaScript</span><span><img src="assets/icons/gold/github.svg" alt="" width="22" height="22">GitHub</span></div>
-    </div>
-    </div>
 
 
     <section id="about" class="container section about-grid">
@@ -387,7 +385,7 @@
               <figcaption><strong>Payment</strong>Cash, card, QR Pay or split payment, plus loyalty points.</figcaption>
             </figure>
             <figure>
-              <div class="tablet"><span class="tablet-cam"></span><img src="assets/images/kedai/shift-finished.jpg" alt="Kedai Kita shift finished screen with receipt and Start Next Shift button" loading="lazy"></div>
+              <div class="tablet"><span class="tablet-cam"></span><img class="img-center" src="assets/images/kedai/shift-finished.jpg" alt="Kedai Kita shift finished screen with receipt and Start Next Shift button" loading="lazy"></div>
               <figcaption><strong>Shift complete</strong>Finish a shift, check the receipt and upgrade your minimarket.</figcaption>
             </figure>
           </div>
@@ -419,7 +417,6 @@
 
   <footer class="container footer">
     <p>&copy; <span id="year"></span> Nurul Izzah Aina Mohd Azmi</p>
-    <p class="credit">Tech logos: <a href="https://simpleicons.org" target="_blank" rel="noopener">Simple Icons</a> (CC0)</p>
     <a href="#" class="to-top">Back to top ↑</a>
   </footer>
 

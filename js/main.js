@@ -116,3 +116,41 @@ const countObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.6 });
 document.querySelectorAll("[data-count]").forEach((el) => countObserver.observe(el));
+
+/* ---------- Mobile menu ---------- */
+const menuToggle = document.querySelector(".menu-toggle");
+const menu = document.getElementById("nav-links");
+
+function setMenu(open) {
+  menu.classList.toggle("open", open);
+  menuToggle.setAttribute("aria-expanded", String(open));
+  menuToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+}
+
+if (menuToggle && menu) {
+  menuToggle.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+  // Close after choosing a link, tapping outside, pressing Escape, or widening the screen
+  menu.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("click", (e) => {
+    if (menu.classList.contains("open") && !e.target.closest(".nav")) setMenu(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && menu.classList.contains("open")) {
+      setMenu(false);
+      menuToggle.focus();
+    }
+  });
+  window.matchMedia("(min-width: 801px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+}
+
+/* ---------- Hero phone: show a different project screenshot every 3 seconds ---------- */
+const slides = [...document.querySelectorAll(".phone-slides img")];
+if (slides.length > 1) {
+  let current = 0;
+  setInterval(() => {
+    if (document.hidden) return; // don't change slides while the tab is in the background
+    slides[current].classList.remove("is-active");
+    current = (current + 1) % slides.length;
+    slides[current].classList.add("is-active");
+  }, 3000);
+}
