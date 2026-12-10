@@ -311,6 +311,7 @@ a:hover { color: var(--navy); }
 .band-dark .tags .ti { filter: drop-shadow(0 0 0.5px rgba(255, 255, 255, 0.6)); }
 
 #projects { padding: 5rem 0 0; }
+#projects.container { width: min(1360px, 94%); }   /* wider than other sections, room for landscape video */
 .projects-grid { display: grid; grid-template-columns: 1fr; }
 
 /* Each project: full-width colour band, no card */
@@ -387,7 +388,15 @@ a:hover { color: var(--navy); }
 .project-cta .btn:hover { background: #fff; border-color: #fff; color: var(--navy); }
 
 /* Feature list, gallery and tablet gallery line up with the text column */
-.project > .features, .project > .gallery, .project > .tablet-gallery { margin-left: 9.5rem; }
+.project > .features, .project > .gallery, .project > .tablet-gallery, .project > .project-video { margin-left: 9.5rem; }
+
+/* Landscape trailer video */
+.project-video { margin: 0; }
+.project-video video {
+  display: block; width: 100%; aspect-ratio: 16 / 9; background: #000;
+  border-radius: var(--radius); border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: var(--shadow);
+}
 
 .features { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 .features li {      /* glass card that lifts on hover */
@@ -559,7 +568,7 @@ a:hover { color: var(--navy); }
   .featured-main { grid-template-columns: 1fr; }
   .featured-main > *:not(.project-head), .status { grid-column: 1; }
   .project-num { grid-column: 1; grid-row: auto; font-size: 3.6rem; margin-bottom: 0.5rem; }
-  .project > .features, .project > .gallery, .project > .tablet-gallery { margin-left: 0; }
+  .project > .features, .project > .gallery, .project > .tablet-gallery, .project > .project-video { margin-left: 0; }
   .features { grid-template-columns: repeat(2, 1fr); }
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .tablet-gallery { grid-template-columns: 1fr; max-width: 520px; }

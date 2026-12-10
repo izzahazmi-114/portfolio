@@ -154,3 +154,25 @@ if (slides.length > 1) {
     slides[current].classList.add("is-active");
   }, 3000);
 }
+
+/* ---------- Trailer videos: play (muted, looping) only while on screen ---------- */
+const allVideos = [...document.querySelectorAll("video")];
+
+// Only one video plays at a time, so sound never overlaps
+allVideos.forEach((v) => v.addEventListener("play", () => {
+  allVideos.forEach((other) => { if (other !== v) other.pause(); });
+}));
+
+const autoVideos = document.querySelectorAll(".autoplay-video");
+if (autoVideos.length && !reduceMotion) {
+  const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(({ target, isIntersecting }) => {
+      if (isIntersecting) {
+        target.play().catch(() => {}); // browser may still block it; controls remain
+      } else {
+        target.pause();
+      }
+    });
+  }, { threshold: 0.6 }); // starts only when most of the video is on screen
+  autoVideos.forEach((v) => videoObserver.observe(v));
+}
